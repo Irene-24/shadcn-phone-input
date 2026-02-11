@@ -1,0 +1,20 @@
+
+# Common ignores
+node_modules/
+.next/
+.env*.local
+.DS_Store
+
+.vscode/
+.idea/
+*.log
+dist/
+build/
+coverage/
+*.tsbuildinfo
+*.env
+*.local
+
+*.zip
+*.tar.gz
+*.bak
